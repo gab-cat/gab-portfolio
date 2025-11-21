@@ -1,0 +1,295 @@
+{
+  "profile": {
+    "name": "Gabriel Angelo Catimbang",
+    "headline": "Senior Developer at ThePILLARS Publication, DevOps Engineer at Detken Development",
+    "about": "I specialize in DevSecOps, full-stack development, and cloud system administration, with hands-on experience managing secure, scalable web infrastructures. I currently serve as the Webmaster at ThePILLARS Publication, where I lead cloud deployments, implement CI/CD pipelines, and optimize system performance and security."
+  },
+  "experience": [
+    {
+      "company": "Detken Development",
+      "role": "DevOps Engineer",
+      "type": "Contract",
+      "dates": "Apr 2025 - Present",
+      "duration": "8 mos",
+      "location": "Remote",
+      "description": "- Led the migration of a production website from Vercel to a self-hosted VPS, improving deployment control and cost efficiency.\n- Set up and maintained server infrastructure, including system administration tasks such as package updates, security hardening, and uptime monitoring.\n- Designed and implemented CI/CD pipelines using GitHub Actions to streamline development and deployment workflows.\n- Ensured smooth transition and minimal downtime during migration through thorough testing and rollback strategies.",
+      "skills": ["DevOps", "Linux System Administration"]
+    },
+    {
+      "company": "ThePILLARS Publication",
+      "roles": [
+        {
+          "role": "Webmaster",
+          "type": "Full-time",
+          "dates": "Aug 2024 - Present",
+          "duration": "1 yr 4 mos",
+          "location": null,
+          "description": "- Oversee project development and delivery, ensure efficient workflows using Kanban boards and manage cloud-based deployments, optimize performance, and secure systems.\n- Implement DevSecOps processes, including CI/CD pipelines, and automate testing, builds, and deployments.",
+          "skills": ["Amazon Web Services (AWS)", "DevOps"]
+        },
+        {
+          "role": "Web Developer",
+          "type": "Full-time",
+          "dates": "Jun 2024 - Jul 2024",
+          "duration": "2 mos",
+          "location": "Hybrid",
+          "description": "- Developed full-stack applications using Nuxt3 for front-end and Express/Mongoose for back-end.\n- Collaborated with teams to design secure, efficient, and user-friendly web solutions.",
+          "skills": ["Nuxt.js", "Express.js"]
+        },
+        {
+          "role": "Frontend Developer",
+          "type": "Apprenticeship",
+          "dates": "Jan 2024 - Jun 2024",
+          "duration": "6 mos",
+          "location": "Hybrid",
+          "description": "- Gained hands-on experience with Vue.js, CSS, JavaScript, and Nuxt3 framework.\n- Contributed to front-end development projects, focusing on seamless user experiences.",
+          "skills": ["Vue.js", "Nuxt3"]
+        }
+      ],
+      "total_duration": "1 yr 11 mos"
+    },
+    {
+      "company": "Old.St Labs",
+      "role": "Software Developer",
+      "type": "Internship",
+      "dates": "Jun 2025 - Sep 2025",
+      "duration": "4 mos",
+      "location": "Remote",
+      "description": "Thrilled to join Old.St Labs as a Software Developer Intern and eager to collaborate with its talented team of innovators—I'm excited to dive in, sharpen my coding skills, and help build high‑quality digital products from ideation all the way to launch.",
+      "skills": ["Next.js", "NestJS"]
+    },
+    {
+      "company": "Quantrics Enterprises Inc.",
+      "role": "eChat Representative - Bell Canada",
+      "type": "Full-time",
+      "dates": "May 2022 - Apr 2025",
+      "duration": "3 yrs",
+      "location": "Naga, Bicol Region, Philippines · Hybrid",
+      "description": "- Effectively resolved all of the customer’s concerns with ease, accuracy, and maintaining engaging dynamics between the customers as proven by the awards given by Bell.\n- Excellence in multitasking as proven by engaging with two customers at the same time while providing the best solutions without diminished quality.",
+      "skills": ["Customer Service", "Customer Relationship Management (CRM)"]
+    },
+    {
+      "company": "Department of Digital Illustration and Animation, Ateneo de Naga University",
+      "role": "Lead Game Programmer (Game Development Camp)",
+      "type": "Internship",
+      "dates": "Jun 2024 - Jul 2024",
+      "duration": "2 mos",
+      "location": "Hybrid",
+      "description": "- Spearheaded the development and implementation of core gameplay mechanics, ensuring a seamless and engaging player experience.\n- Coordinated with the team to design, develop, and refine game systems and features using Agile and Scrum methodologies.",
+      "skills": ["Jira", "Unreal Engine 4"]
+    }
+  ],
+  "education": [
+    {
+      "school": "Ateneo de Naga University",
+      "degree": "Bachelor of Science - BS, Computer Science",
+      "dates": "Aug 2022 - Jun 2026",
+      "skills": ["Software Development", "Database"]
+    },
+    {
+      "school": "Ateneo de Naga University",
+      "degree": "Senior High School, Accountancy and Business Management (ABM)",
+      "dates": "Aug 2020 - Jun 2022"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "GitHub Foundations Certification",
+      "issuer": "GitHub",
+      "date": "Dec 2024",
+      "credential_id": "dcde5918-9ae2-44cd-89ac-35fc76c44959",
+      "skills": ["GitHub", "GitHub Actions"],
+      "logo": "",
+      "link": "https://www.credly.com/badges/dcde5918-9ae2-44cd-89ac-35fc76c44959/public_url"
+    },
+    {
+      "name": "Master Nuxt 3 - Full-Stack Complete Guide",
+      "issuer": "Udemy",
+      "date": "Dec 2024",
+      "credential_id": "UC-c236c9e1-3b33-481a-91cc-d9ca6da19e0e",
+      "skills": ["Nuxt.js", "Nuxt3"],
+      "logo": "",
+      "link": "https://www.udemy.com/certificate/UC-c236c9e1-3b33-481a-91cc-d9ca6da19e0e/"
+    },
+    {
+      "name": "MongoDB Node.js Developer Path",
+      "issuer": "MongoDB",
+      "date": "Dec 2024",
+      "credential_id": "MDB5voas4ali7",
+      "skills": [
+        "MongoDB",
+        "Mongoose ODM",
+        "BSON",
+        "Database Design",
+        "Database Administration"
+      ],
+      "logo": "",
+      "link": "https://ti-user-certificates.s3.amazonaws.com/ae62dcd7-abdc-4e90-a570-83eccba49043/b6e7a301-a841-445c-bdc2-1947ad26c237-gabriel-angelo-b-catimbang-ceaea107-2ca8-4f7c-a0e0-a0b58ecb7bbf-certificate.pdf"
+    },
+    {
+      "name": "Unreal Engine 5: Soulslike Melee Combat System",
+      "issuer": "Udemy",
+      "date": "Jul 2024",
+      "credential_id": "UC-7fc26bda-c805-41fe-8083-c0e988b72958",
+      "skills": [
+        "Unreal Engine 5",
+        "Game Development",
+        "Blueprinting",
+        "Game Programming"
+      ],
+      "logo": "",
+      "link": "https://www.udemy.com/certificate/UC-7fc26bda-c805-41fe-8083-c0e988b72958/"
+    },
+    {
+      "name": "Docker for the Absolute Beginner - Hands On - DevOps",
+      "issuer": "Udemy",
+      "date": "Jun 2024",
+      "credential_id": "UC-318e99a9-cb34-46e5-bb3c-ce02129142f7",
+      "skills": ["Docker", "Docker Products"],
+      "logo": "",
+      "link": "https://www.udemy.com/certificate/UC-318e99a9-cb34-46e5-bb3c-ce02129142f7/"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Your Daily Tarot",
+      "dates": "Oct 2025 - Oct 2025",
+      "associated_with": "Ateneo de Naga University",
+      "description": "✨ 𝙀𝙭𝙘𝙞𝙩𝙚𝙙 𝙩𝙤 𝙨𝙝𝙖𝙧𝙚 𝙢𝙮 𝙡𝙖𝙩𝙚𝙨𝙩 𝙥𝙧𝙤𝙟𝙚𝙘𝙩 — 𝙔𝙤𝙪𝙧 𝘿𝙖𝙞𝙡𝙮 𝙏𝙖𝙧𝙤𝙩! ✨\nAfter getting constant requests from friends for tarot readings, I decided to automate the experience and built this Facebook page with an integrated Messenger bot — all in just one day. Now, anyone can access daily tarot readings and personalized guidance whenever they need it, from asking questions to seeking insight to starting the day inspired.\nThis project was built using:\n𝗖𝗼𝗻𝘃𝗲𝘅 as the backend framework\n𝗙𝗮𝗰𝗲𝗯𝗼𝗼𝗸 𝗠𝗲𝘀𝘀𝗲𝗻𝗴𝗲𝗿 𝗔𝗣𝗜 for chat interactions\n𝗚𝗲𝗺𝗶𝗻𝗶 for generating insightful tarot readings\n𝗫𝗲𝗻𝗱𝗶𝘁 (mock payments) for simulating transactional features\nCheck it out here, and send a message to the page 👉 https://www.facebook.com/profile.php?id=61581609587748",
+      "skills": ["Convex", "Google Gemini"],
+      "link": "https://www.facebook.com/profile.php?id=61581609587748",
+      "image": ""
+    },
+    {
+      "name": "CS Guild Website",
+      "dates": "Jun 2025 - Aug 2025",
+      "associated_with": "Ateneo de Naga University",
+      "description": "A dedicated digital platform for Computer Studies students\nI created csguild.tech to serve as a hub where Computer Studies students can connect, learn, and grow together. The platform is designed to empower students with opportunities for collaboration, visibility, and skill-building.\nKey Features & Contributions:\n🌐 Built and launched the website from the ground up, ensuring usability and scalability.\n🎓 Learning hub where students can access resources and participate in events.\n💡 Project sharing space where students can post their work and seek help or feedback.\n🚀 Apprenticeship application portal to connect students with real-world opportunities.\n✍️ Publishing platform for students to write and showcase their own articles.\n🤝 Fostered a community-driven environment that blends technology, mentorship, and collaboration.",
+      "skills": ["Next.js", "NestJS"],
+      "link": "csguild.tech",
+      "image": ""
+    },
+    {
+      "name": "ThePILLARS Publication Website",
+      "dates": "Jun 2024 - Present",
+      "associated_with": "ThePILLARS Publication",
+      "description": "ThePILLARS Publication Website is the official digital platform of ThePILLARS Publication, the student publication of Ateneo de Naga University. It serves as a dynamic hub for news, features, and multimedia content, reflecting the publication's commitment to delivering timely and relevant information to the university community and beyond.\n\nKey Features:\n- Content Management System (CMS): A robust backend powered by Convex, allowing editors and writers to easily manage and publish articles, photos, and videos.\n- Responsive Design: A modern, mobile-first design built with Next.js and Tailwind CSS, ensuring a seamless experience across all devices.\n- Interactive Elements: Engaging features such as photo galleries, video embeds, and social media integration to enhance user interaction.\n- Performance Optimization: Fast load times and smooth navigation, optimized for a wide range of internet speeds.\n- SEO-Friendly: Structured data and SEO best practices implemented to improve visibility on search engines.\n\nMy Role:\nAs the Webmaster, I led the development and maintenance of the website, overseeing the technical aspects from initial design to deployment and ongoing updates. I worked closely with the editorial team to ensure the platform met their needs and effectively showcased their content.",
+      "skills": [
+        "Convex",
+        "Next.js",
+        "Tailwind CSS",
+        "Vercel",
+        "Amazon Web Services (AWS)",
+        "GitHub",
+        "GitHub Actions",
+        "Docker",
+        "Linux",
+        "Nginx"
+      ],
+      "link": "https://thepillarspublication.org",
+      "image": ""
+    },
+    {
+      "name": "ThePILLARS Publication Mobile App",
+      "dates": "Jun 2024 - Present",
+      "associated_with": "ThePILLARS Publication",
+      "description": "ThePILLARS Publication Mobile App is the official mobile application of ThePILLARS Publication, designed to provide Ateneo de Naga University students and the wider community with on-the-go access to the latest news, features, and multimedia content.\n\nKey Features:\n- Native Mobile Experience: Developed using React Native, offering a smooth and responsive user interface on both iOS and Android devices.\n- Real-time Content Updates: Seamless integration with the Convex backend, ensuring users receive the latest articles and updates as soon as they are published.\n- Push Notifications: Users can opt-in to receive push notifications for breaking news and important announcements.\n- Offline Reading: Articles can be saved for offline reading, allowing users to access content even without an internet connection.\n- Multimedia Support: Full support for images and videos within articles, providing a rich media experience.\n- User-Friendly Interface: Intuitive navigation and a clean design make it easy for users to find and consume content.\n\nMy Role:\nAs the lead developer for the mobile app, I was responsible for the entire development lifecycle, from initial concept and design to implementation, testing, and deployment on app stores. I utilized React Native to build a cross-platform application and integrated it with our Convex backend to ensure real-time content delivery.",
+      "skills": [
+        "React Native",
+        "Convex",
+        "Vercel",
+        "Amazon Web Services (AWS)",
+        "GitHub",
+        "GitHub Actions",
+        "Docker",
+        "Linux",
+        "Nginx"
+      ],
+      "link": null,
+      "image": ""
+    }
+  ],
+  "awards": [
+    {
+      "name": "2nd Place, SparkLabs Hackathon Challenge",
+      "issuer": "AdNU TACTICS",
+      "date": "Oct 2025",
+      "associated_with": "Ateneo de Naga University",
+      "description": "• Joined the SparkLabs Hackathon and pitched VeriPHI — an API for effortless, trustworthy digital identity verification, winning 2nd place! 🥈\n• Built with Convex, Gemini, Browserbase, and Firecrawl, guided by our amazing teammates, mentor, and judges who made this journey inspiring and impactful.",
+      "logo": ""
+    },
+    {
+      "name": "Top 5 Finalist, Concati API Build Labs competition",
+      "issuer": "Concati / 917 Ventures",
+      "date": "Oct 2025",
+      "associated_with": "Ateneo de Naga University",
+      "description": "- Ranked among the Top 5 Finalists at the Concati API Build Labs competition in Mactan, Cebu, showcasing innovation and technical excellence in API development.",
+      "logo": ""
+    }
+  ],
+  "skills": [
+    "Google Gemini",
+    "Xendit",
+    "DevOps",
+    "Linux System Administration",
+    "Amazon Web Services (AWS)",
+    "GitHub",
+    "GitHub Actions",
+    "Docker",
+    "Nginx",
+    "Next.js",
+    "NestJS",
+    "Convex",
+    "Tailwind CSS",
+    "Vercel",
+    "React Native",
+    "Nuxt.js",
+    "Express.js",
+    "Vue.js",
+    "CSS",
+    "JavaScript",
+    "MongoDB",
+    "Mongoose ODM",
+    "BSON",
+    "Database Design",
+    "Database Administration",
+    "Unreal Engine 4",
+    "Game Development",
+    "Blueprinting",
+    "Game Programming",
+    "Customer Service",
+    "Customer Relationship Management (CRM)",
+    "Jira",
+    "Software Development",
+    "Database",
+    "Adobe Photoshop",
+    "Marketing"
+  ],
+  "testimonials": [
+    {
+      "quote": "Gabriel is a fantastic developer who always goes the extra mile. His attention to detail and creative solutions are top-notch.",
+      "name": "Sarah Jenkins",
+      "title": "Project Manager at TechFlow"
+    },
+    {
+      "quote": "Working with Gabriel was a breeze. He understood our requirements perfectly and delivered a website that exceeded our expectations.",
+      "name": "Michael Chen",
+      "title": "Founder of StartUp Inc."
+    },
+    {
+      "quote": "I was impressed by Gabriel's technical skills and his ability to explain complex concepts in simple terms. Highly recommended!",
+      "name": "Emily Rodriguez",
+      "title": "Marketing Director at Creative Solutions"
+    },
+    {
+      "quote": "Gabriel's work on our mobile app was outstanding. He delivered on time and the app runs smoothly on all devices.",
+      "name": "David Kim",
+      "title": "CTO at MobileFirst"
+    },
+    {
+      "quote": "A true professional. Gabriel's dedication to quality and user experience is evident in every project he touches.",
+      "name": "Lisa Thompson",
+      "title": "Lead Designer at Artistry"
+    }
+  ]
+}
